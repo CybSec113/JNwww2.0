@@ -4,12 +4,28 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Joshua — Data governance and engineering</title>
+<title>Under Development</title>
 <style>
 :root{color-scheme:light dark;--bg:#f7f9fa;--ink:#15232d;--mute:#526471;--line:#cbd5dc;--accent:#0b6470}
 @media (prefers-color-scheme:dark){:root{--bg:#101a21;--ink:#e6edf1;--mute:#9db0bc;--line:#2c3d49;--accent:#6fc3cc}}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "IBM Plex Sans","Segoe UI",system-ui,sans-serif}
-main{max-width:46rem;margin:auto;padding:3rem 1.25rem}
+body{position:relative;isolation:isolate;margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 12%,#dceeff 0,transparent 42%),radial-gradient(ellipse at 88% 78%,#e0e9ff 0,transparent 42%),var(--bg);color:var(--ink);font:1rem/1.6 "IBM Plex Sans","Segoe UI",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){body{background:radial-gradient(ellipse at 12% 12%,#173b61 0,transparent 44%),radial-gradient(ellipse at 88% 78%,#252454 0,transparent 44%),var(--bg)}}
+.ambient{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.sun{position:absolute;top:50%;left:50%;width:clamp(3rem,7vw,6rem);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 35% 32%,#d7f4ff,#6ab7f5 42%,#5075d7 72%,#4261b8);box-shadow:0 0 2rem #4da8ff55,0 0 6rem #547ff033}
+.orbit{position:absolute;top:50%;left:50%;border:1px solid #337dc32e;border-radius:50%;translate:-50% -50%;animation:orbit 58s linear infinite;will-change:transform}
+.orbit-one{width:min(34vw,22rem);aspect-ratio:1.65;animation-duration:34s}
+.orbit-two{width:min(54vw,37rem);aspect-ratio:1.65;animation-duration:49s;animation-direction:reverse}
+.orbit-three{width:min(74vw,52rem);aspect-ratio:1.65;animation-duration:68s}
+.orbit-four{width:min(94vw,68rem);aspect-ratio:1.65;animation-duration:91s;animation-direction:reverse}
+.planet{position:absolute;top:0;left:50%;display:block;width:clamp(.65rem,1.5vw,1.15rem);aspect-ratio:1;translate:-50% -50%;overflow:hidden;border-radius:50%;background:radial-gradient(circle at 32% 28%,#d7f3ff,#70bdf4 44%,#3e71b7 76%,#244779);box-shadow:0 0 .8rem #59aaff66}
+.planet-two{width:clamp(.85rem,2vw,1.5rem);background:radial-gradient(circle at 32% 28%,#d8e6ff,#879cf0 45%,#4c5fbd 78%,#303b7e)}
+.planet-three{width:clamp(1rem,2.4vw,1.8rem);background:radial-gradient(circle at 32% 28%,#d6f8ff,#63c9df 45%,#358bb5 78%,#245477)}
+.planet-four{width:clamp(1.2rem,2.8vw,2.1rem);background:radial-gradient(circle at 32% 28%,#e0e5ff,#7f8de0 45%,#4f58a8 78%,#363d70)}
+.surface{position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(90deg,transparent 0 5px,#173e8233 6px 8px,transparent 11px 15px);background-size:35px 100%;animation:surface-spin 7s linear infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes surface-spin{to{background-position:35px 0}}
+@media(prefers-reduced-motion:reduce){.orbit,.surface{animation:none}.orbit-two{transform:rotate(72deg)}.orbit-three{transform:rotate(144deg)}.orbit-four{transform:rotate(216deg)}}
+main{position:relative;max-width:46rem;margin:auto;padding:3rem 1.25rem;text-align:center}
 h1{font-size:2.6rem;line-height:1.1;margin:0 0 .5rem}
 h2{font-size:1.3rem;margin:3rem 0 1rem;padding-bottom:.4rem;border-bottom:2px solid var(--accent)}
 h3{font-size:1rem;margin:1.5rem 0 0}
@@ -19,10 +35,18 @@ nav a{margin-right:1rem}
 </style>
 </head>
 <body>
+<div class="ambient" aria-hidden="true">
+  <span class="sun"></span>
+  <span class="orbit orbit-one"><span class="planet"><span class="surface"></span></span></span>
+  <span class="orbit orbit-two"><span class="planet planet-two"><span class="surface"></span></span></span>
+  <span class="orbit orbit-three"><span class="planet planet-three"><span class="surface"></span></span></span>
+  <span class="orbit orbit-four"><span class="planet planet-four"><span class="surface"></span></span></span>
+</div>
 <main>
 
 <header>
-  <h1>Under Development. Check back soon!</h1>
+  <h1>Under Development.</h1>
+  <h1>Check back soon!</h1>
 </header>
 
 </main>
