@@ -25,9 +25,23 @@ h3{font-size:1rem;margin:1.5rem 0 0}
 a{color:var(--accent)}
 header{padding:2rem 0}
 header p,.section-copy{color:var(--mute)}
-.section-nav{position:sticky;top:0;z-index:1;display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem;padding:.75rem;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.section-nav a{padding:.35rem .65rem;border-radius:.4rem;text-decoration:none}
-.section-nav a:hover,.section-nav a:focus-visible{background:var(--line)}
+.section-copy{text-align:justify}
+.company-entry{display:grid;grid-template-columns:8rem minmax(0,1fr);align-items:center;gap:1rem;text-align:left}
+.company-entry+ul{margin-left:8rem;padding-left:1rem}
+.company-logo{display:block;width:100%;height:2rem;object-fit:contain;object-position:left center}
+.company-logo-large{height:4rem}
+.company-initials{display:flex;align-items:center;height:4rem;font-size:1.6rem;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.company-logo-group{display:flex;align-items:center;gap:.3rem;width:100%;height:2rem}
+.company-logo-group img:first-child{width:1.35rem;height:1.45rem;flex:none;object-fit:contain}
+.company-logo-group img:last-child{width:calc(100% - 1.65rem);height:auto;max-height:1.25rem;object-fit:contain;object-position:left center}
+.section-menu{position:sticky;top:.75rem;z-index:1;display:flex;justify-content:flex-end}
+.section-menu summary{display:grid;place-items:center;width:2.75rem;height:2.75rem;border:1px solid var(--line);border-radius:.5rem;background:color-mix(in srgb,var(--bg) 90%,transparent);color:var(--ink);cursor:pointer;list-style:none}
+.section-menu summary::-webkit-details-marker{display:none}
+.section-menu summary:focus-visible,.section-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.section-menu summary:hover,.section-nav a:hover{background:var(--line)}
+.section-menu svg{width:1.4rem;height:1.4rem}
+.section-nav{position:absolute;top:calc(100% + .5rem);right:0;display:flex;flex-direction:column;min-width:12rem;padding:.4rem;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:.5rem;box-shadow:0 .5rem 1.5rem #0002}
+.section-nav a{padding:.5rem .65rem;border-radius:.3rem;text-decoration:none}
 .about-section{padding:1rem 0 2rem;text-align:left;scroll-margin-top:5rem}
 .about-section h2{margin-top:1rem}
 .contact-links{display:flex;flex-wrap:wrap;gap:1rem;list-style:none;padding:0}
